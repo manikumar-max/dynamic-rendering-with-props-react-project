@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/dynamic-rendering-with-props-react-project/static/css/main.dd124cc9.css",
+    "main.js": "/dynamic-rendering-with-props-react-project/static/js/main.660102bc.js",
+    "static/js/453.7a3814d8.chunk.js": "/dynamic-rendering-with-props-react-project/static/js/453.7a3814d8.chunk.js",
+    "index.html": "/dynamic-rendering-with-props-react-project/index.html",
+    "main.dd124cc9.css.map": "/dynamic-rendering-with-props-react-project/static/css/main.dd124cc9.css.map",
+    "main.660102bc.js.map": "/dynamic-rendering-with-props-react-project/static/js/main.660102bc.js.map",
+    "453.7a3814d8.chunk.js.map": "/dynamic-rendering-with-props-react-project/static/js/453.7a3814d8.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.dd124cc9.css",
+    "static/js/main.660102bc.js"
+  ]
+}
